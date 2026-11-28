@@ -1,98 +1,402 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="author" content="Shaik Nasreeen">
-        <meta name="description" content="Shaik NAsreen's personal portfolio">
-        <title>Shaik NAsreen | Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <header>
-            <h1>Nasreen's Portfolio</h1>
-            <p>Web Developer | CSE Student</p>
-        </header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Shaik Nasreen">
+    <meta name="description" content="Portfolio of Shaik Nasreen, aspiring web developer">
+
+    <title>Nasreen | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">N</span>
+                <span class="logo-text">
+                    <strong>Nasreen</strong>
+                    <small>Web Developer</small>
+                </span>
+            </a>
+
+            <nav class="nav-bar" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact" class="nav-contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
 
 
-        <nav class="nav_bar">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
-        </nav>
-        
-        <main>
+    <main>
 
-            <section id="home">
-                <figure>
-                    <img src="profile.png">
-                    <figcaption>Shaik Nasreen</figcaption>
-                </figure>
-                <div>
-                    <p id="wish">Hello, I'm </p>
-                    <h2 id="my_name">Nasreen 👋</h2>
-                    <p id="intro">
-                        Welcome to my personal portfolio. I am passionate about learning technology and developing my skills.
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <p class="hero-label">
+                        <span class="status-dot"></span>
+                        Computer Science Student
                     </p>
+
+                    <h1>
+                        Hello, I'm <span>Nasreen.</span>
+                    </h1>
+
+                    <h2>
+                        Aspiring Web Developer
+                    </h2>
+
+                    <p class="hero-description">
+                        I enjoy building websites, solving problems, and learning
+                        new technologies. I'm passionate about turning ideas into
+                        simple, useful, and user-friendly digital experiences.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            View My Projects
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/ShaikNasreenNov25"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+
+                        <a href="https://linkedin.com/in/nasreensk/"
+                           target="_blank" rel="noopener noreferrer">
+                            LinkedIn ↗
+                        </a>
+                    </div>
+
                 </div>
-                
-            </section>
 
-            <section id="about">
-                <h2>About Me</h2>
-                <p>
-                    Hello! I'm Shak Nasreen. I am interested in web development and technology. I enjoy learning new skills and creating simple and useful websites.
-                </p>
-                <P>
-                    My goal is to improve my technologies knowledge and build a successful career in the field of technology.
-                </P>
-            </section><hr>
+                <div class="hero-image-wrapper">
+                    <div class="image-decoration"></div>
 
-            <section id="education">
-                <h2>Education</h2>
-                <article>
-                    <h3>B.Tech</h3>
-                    <p>St.Mary's Group Of Institution Guntur For Women</p>
-                    <p>Course: CSE</p>
-                    <p>Year: <time>2023</time> - <time>2026</time></p>
-                </article>
-                <article>
-                    <h3>Intermediate</h3>
-                    <p>Guntur Womens College</p>
-                    <p>Year: 2021 - 2023</p>
-                </article>
+                    <img src="profile.png"
+                         alt="Portrait of Nasreen"
+                         class="profile-image">
 
-                <article>
-                    <h3>School</h3>
-                    <p>SGNK School</p>
-                    <p>Year: 2021</p>
-                </article>    
-            </section><hr>
+                    <div class="image-card">
+                        <span class="image-card-icon">✦</span>
+                        <div>
+                            <strong>Always Learning</strong>
+                            <p>Growing one project at a time</p>
+                        </div>
+                    </div>
+                </div>
 
-            <section id="skills">
-                <h2>My Skills</h2>
-                <ul>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>Python</li>
-                    <li>Django</li>
-                    <li>DSA</li>
-                </ul>
-            </section><hr>
+            </div>
+        </section>
 
-            <section id="contact">
-                <h2>Let's Connect</h2>
-                <p>
-                    I'd like to hear from you. Feel free to contact me.
-                </p>
-                <a href="mailto:khaleelnasreen687@gmail.com" >
-                    Email ME
-                </a>
-            </section><hr>
-        </main>
-        <footer>
-            <p>&copy; 2026 Nasreen. All rights reserved</p>
-        </footer>
-    </body>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">GET TO KNOW ME</p>
+                    <h2>About Me</h2>
+                    <p>Curious about technology. Focused on growing.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-text">
+                        <h3>A little about my journey</h3>
+
+                        <p>
+                            I'm a Computer Science Engineering student interested
+                            in web development and software technologies.
+                            I enjoy exploring how websites work, writing code,
+                            and creating projects that solve simple real-world problems.
+                        </p>
+
+                        <p>
+                            Currently, I'm strengthening my programming and
+                            development skills through hands-on practice,
+                            personal projects, and continuous learning.
+                            My goal is to become a skilled developer and
+                            contribute to meaningful technology projects.
+                        </p>
+                    </div>
+
+                    <div class="about-highlight">
+                        <div class="highlight-icon">⌘</div>
+                        <h3>Learning by Building</h3>
+                        <p>
+                            Exploring ideas, writing code, learning from mistakes,
+                            and improving with every project.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Education Section -->
+        <section id="education" class="section section-soft">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">MY BACKGROUND</p>
+                    <h2>Education</h2>
+                    <p>My academic journey in computer science.</p>
+                </div>
+
+                <div class="education-grid">
+
+                    <article class="education-card">
+                        <span class="education-icon">🎓</span>
+                        <p class="education-year">2023 – Present</p>
+                        <h3>B.Tech – Computer Science</h3>
+                        <p>St. Mary's Group of Institutions, Guntur</p>
+                        <span class="education-tag">Undergraduate</span>
+                    </article>
+
+                    <article class="education-card">
+                        <span class="education-icon">📘</span>
+                        <p class="education-year">2021 – 2023</p>
+                        <h3>Intermediate – MPC</h3>
+                        <p>Guntur Women's College</p>
+                        <span class="education-tag">Intermediate</span>
+                    </article>
+
+                    <article class="education-card">
+                        <span class="education-icon">📚</span>
+                        <p class="education-year">Completed in 2021</p>
+                        <h3>Secondary Education</h3>
+                        <p>SGNK School</p>
+                        <span class="education-tag">School Education</span>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">WHAT I WORK WITH</p>
+                    <h2>My Skills</h2>
+                    <p>Technologies I have learned and practiced.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon">H</div>
+                        <h3>HTML5</h3>
+                        <p>Building structured and accessible web pages.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">C</div>
+                        <h3>CSS3</h3>
+                        <p>Styling websites and creating responsive layouts.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">JS</div>
+                        <h3>JavaScript</h3>
+                        <p>Learning interactive web development.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">Py</div>
+                        <h3>Python</h3>
+                        <p>Programming, problem solving, and backend logic.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">Dj</div>
+                        <h3>Django</h3>
+                        <p>Building web applications using Python.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">DS</div>
+                        <h3>DSA</h3>
+                        <p>Practicing data structures and algorithms.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Projects Section -->
+        <section id="projects" class="section section-soft">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">WHAT I'VE BUILT</p>
+                    <h2>My Projects</h2>
+                    <p>Some projects from my learning and development journey.</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-top project-purple">
+                            <span class="project-number">01</span>
+                            <span class="project-symbol">✓</span>
+                        </div>
+
+                        <div class="project-content">
+                            <h3>Django To-Do Application</h3>
+                            <p>
+                                A task management web application that allows
+                                users to create, update, delete, and manage
+                                their tasks with authentication.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+
+                            <!-- Add your GitHub project link here -->
+                            <!-- <a href="YOUR_PROJECT_LINK" class="project-link">View Project ↗</a> -->
+                        </div>
+                    </article>
+
+
+                    <article class="project-card">
+                        <div class="project-top project-blue">
+                            <span class="project-number">02</span>
+                            <span class="project-symbol">▣</span>
+                        </div>
+
+                        <div class="project-content">
+                            <h3>Employee Registration System</h3>
+                            <p>
+                                A web-based registration application that
+                                collects employee information and stores
+                                submitted details using Django.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>Database</span>
+                                <span>HTML/CSS</span>
+                            </div>
+
+                            <!-- Add your GitHub project link here -->
+                            <!-- <a href="YOUR_PROJECT_LINK" class="project-link">View Project ↗</a> -->
+                        </div>
+                    </article>
+
+
+                    <article class="project-card">
+                        <div class="project-top project-green">
+                            <span class="project-number">03</span>
+                            <span class="project-symbol">▧</span>
+                        </div>
+
+                        <div class="project-content">
+                            <h3>Interactive Image Gallery</h3>
+                            <p>
+                                A responsive image gallery with a grid layout,
+                                image viewing interaction, and hover effects
+                                using frontend technologies.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <!-- Add your GitHub project link here -->
+                            <!-- <a href="YOUR_PROJECT_LINK" class="project-link">View Project ↗</a> -->
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+
+                <div class="contact-card">
+
+                    <p class="section-label">LET'S CONNECT</p>
+
+                    <h2>Have an opportunity<br>or an idea?</h2>
+
+                    <p>
+                        I'm always interested in learning, collaborating,
+                        and connecting with people who are passionate about technology.
+                    </p>
+
+                    <a href="mailto:khaleelnasreen687@gmail.com"
+                       class="btn btn-primary contact-button">
+                        Send Me an Email ↗
+                    </a>
+
+                    <div class="contact-links">
+                        <a href="https://github.com/ShaikNasreenNov25"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub
+                        </a>
+
+                        <a href="https://linkedin.com/in/nasreensk/"
+                           target="_blank" rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+
+            <p>Designed & built by Nasreen</p>
+            <p>© 2026 All rights reserved.</p>
+
+        </div>
+    </footer>
+
+</body>
 </html>
